@@ -19,4 +19,4 @@ Generative AI tools were used responsibly as a supplementary learning and produc
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](https://put-the-public-link-from-google-drive-here)
+https://drive.google.com/drive/folders/1vvFREvhVQBJ72mAOqg_0B0lZUnHWMdh0?usp=sharing
